@@ -1,0 +1,13 @@
+# Secrets for running the Worker locally with `npx wrangler dev`.
+# Copy to .dev.vars (ignored by git) and fill in real values. For the deployed
+# Worker, set each one with `npx wrangler secret put <NAME>` instead.
+# These are FAKE values.
+
+TWILIO_AUTH_TOKEN="fake-twilio-auth-token"
+ANTHROPIC_API_KEY="fake-anthropic-api-key"
+GOOGLE_CLIENT_ID="000000000000-fakeclientid.apps.googleusercontent.com"
+GOOGLE_CLIENT_SECRET="fake-google-client-secret"
+# 32 random bytes: node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
+COOKIE_KEY="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+# Optional: an address that receives urgent alerts, such as a Slack incoming webhook.
+ALERT_WEBHOOK_URL=""
